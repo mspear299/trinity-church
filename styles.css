@@ -104,12 +104,11 @@ header{
 }
 
 .trinity-container{
-  padding: 1rem;
+  padding: 2.5rem 1rem 2.5rem 1rem;
   border-radius: 3%;
   align-items: center;
   background-color: var(--clr-bg-100);
   color: var(--ff-color-primary);
-  padding: 2em;
 }
 
 .bulletin-link:hover, .youtube-link:hover, .facebook-link:hover{
@@ -118,7 +117,7 @@ header{
 
 .slideshow{
   width:  min(90%, 28rem);
-  height: 27.5rem;
+  height: 27rem;
   border-radius: 3%;
 }
 
