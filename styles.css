@@ -136,13 +136,14 @@ header{
 }
 
 footer{
-  padding: 50px; 
-  font-size: 14px; 
-  letter-spacing: 2px;
+  padding: 30px;
+  font-size: 14px;
+  letter-spacing: 1px;
+  text-align: center;
   display:flex;
-  align-items:center;
-  justify-content:space-around;
-  flex-direction:row;
+  align-items: center;
+  justify-content: space-around;
+  flex-direction: row;
   background: var(--clr-bg-200);
   color: var(--ff-color-primary);
 }
