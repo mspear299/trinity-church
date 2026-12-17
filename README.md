@@ -1,1 +1,3 @@
 # trinity-church
+
+Website prototype
